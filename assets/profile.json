@@ -2,8 +2,8 @@
   "stats": {
     "repos": 35,
     "stars": 550,
-    "commits": 1025,
-    "followers": 128
+    "commits": 1092,
+    "followers": 127
   },
   "repos": {
     "bonooru": {
@@ -44,6 +44,11 @@
     }
   },
   "posts": [
+    {
+      "title": "Bonooru Devlog #5: Teaching it to read music",
+      "url": "https://bstz.it/p/bonooru-devlog-5/",
+      "date": "2026-11-30"
+    },
     {
       "title": "Bonooru Devlog #4: A window, three lights and a gamepad",
       "url": "https://bstz.it/p/bonooru-devlog-4/",
@@ -138,11 +143,6 @@
       "title": "Don't be mad, BMAD instead",
       "url": "https://bstz.it/p/dont-be-mad-bmad-instead/",
       "date": "2026-03-26"
-    },
-    {
-      "title": "AI and the Craft: are we extending ourselves, or outsourcing ourselves?",
-      "url": "https://bstz.it/p/ai-and-the-craft-are-we-extending-ourselves-or-outsourcing-ourselves/",
-      "date": "2026-03-03"
     }
   ]
 }
