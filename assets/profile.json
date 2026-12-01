@@ -1,13 +1,13 @@
 {
   "stats": {
     "repos": 35,
-    "stars": 550,
-    "commits": 1092,
-    "followers": 127
+    "stars": 555,
+    "commits": 1109,
+    "followers": 128
   },
   "repos": {
     "bonooru": {
-      "stars": 2,
+      "stars": 6,
       "description": "Plays melodies on the in-game ocarina by emulating a wired Switch 2 controller (2x RP2040-Zero + Rust desktop app). Unofficial fan project.",
       "url": "https://github.com/basteez/bonooru",
       "language": "Rust"
@@ -19,7 +19,7 @@
       "language": "GDScript"
     },
     "mumble-speech": {
-      "stars": 18,
+      "stars": 19,
       "description": "Video-game mumble speech synthesis (Undertale, Banjo-Kazooie, Animal Crossing styles). Rust core with web, Godot, Unity and C bindings.",
       "url": "https://github.com/basteez/mumble-speech",
       "language": "JavaScript"
