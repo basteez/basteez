@@ -2,8 +2,8 @@
   "stats": {
     "repos": 35,
     "stars": 556,
-    "commits": 1113,
-    "followers": 134
+    "commits": 1124,
+    "followers": 135
   },
   "repos": {
     "bonooru": {
@@ -44,6 +44,11 @@
     }
   },
   "posts": [
+    {
+      "title": "The Self is not an orchestrator",
+      "url": "https://bstz.it/p/the-self-is-not-an-orchestrator/",
+      "date": "2026-12-03"
+    },
     {
       "title": "Bonooru Devlog #5: Teaching it to read music",
       "url": "https://bstz.it/p/bonooru-devlog-5/",
@@ -137,11 +142,6 @@
     {
       "title": "BMAD: meet the crew",
       "url": "https://bstz.it/p/bmad-meet-the-crew/",
-      "date": "2026-03-26"
-    },
-    {
-      "title": "Don't be mad, BMAD instead",
-      "url": "https://bstz.it/p/dont-be-mad-bmad-instead/",
       "date": "2026-03-26"
     }
   ]
