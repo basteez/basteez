@@ -2,7 +2,7 @@
   "stats": {
     "repos": 35,
     "stars": 556,
-    "commits": 1142,
+    "commits": 1145,
     "followers": 138
   },
   "repos": {
@@ -44,6 +44,11 @@
     }
   },
   "posts": [
+    {
+      "title": "Bonooru Devlog #6: The song reaches the Switch (almost every note)",
+      "url": "https://bstz.it/p/bonooru-devlog-6/",
+      "date": "2026-12-18"
+    },
     {
       "title": "The Self is not an orchestrator",
       "url": "https://bstz.it/p/the-self-is-not-an-orchestrator/",
@@ -137,11 +142,6 @@
     {
       "title": "BMAD in action: building TODOdoro",
       "url": "https://bstz.it/p/bmad-in-action-building-tododoro/",
-      "date": "2026-03-26"
-    },
-    {
-      "title": "BMAD: meet the crew",
-      "url": "https://bstz.it/p/bmad-meet-the-crew/",
       "date": "2026-03-26"
     }
   ]
